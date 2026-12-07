@@ -59,6 +59,8 @@
     }
     .badge.live { color: var(--live); }
     .badge.soon { color: var(--soon); }
+    .badge.private { color: var(--accent); }
+    .note { font-size: 13px; color: var(--muted); }
     .meta { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; }
     .tag {
       font-size: 12px; color: var(--muted); background: #1a1e2a;
@@ -78,18 +80,18 @@
 
     <main class="grid">
       <!-- To add a dashboard: copy one card, change the link, title, text and tags. -->
-      <a class="card" href="/license-flip-dashboard/">
+      <div class="card">
         <div class="row">
           <h2>License Flip</h2>
-          <span class="badge live">Live</span>
+          <span class="badge private">Internal</span>
         </div>
         <p>Sign-in health of users moved from the Platform licence to the Salesforce licence: who has signed in on the new profile, failures, and trends by profile and region.</p>
         <div class="meta">
           <span class="tag">Salesforce</span>
           <span class="tag">Refreshes every 30 min</span>
         </div>
-        <span class="open">Open dashboard →</span>
-      </a>
+        <span class="note">Shared privately with the programme team</span>
+      </div>
 
       <div class="card soon">
         <div class="row">

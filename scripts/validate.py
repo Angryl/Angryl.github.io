@@ -39,7 +39,7 @@ for page in ("index.html", "404.html"):
     if page == "index.html":
         cards = [h for h in p.hrefs if h != "/"]
         bad = [h for h in cards if not re.fullmatch(r"/[a-z0-9][a-z0-9-]*/", h)]
-        check(cards and not bad, f"{len(cards)} dashboard link(s), all relative like /name/",
+        check(not bad, f"{len(cards)} dashboard link(s), all relative like /name/",
               f"card links must look like /repository-name/ (bad: {bad or 'no cards'})")
 
 email = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}")

@@ -6,7 +6,7 @@ The landing page at **<https://dashboard.kalpaantar.com>** that lists every publ
 
 | Dashboard | Repository | Address | Status |
 |---|---|---|---|
-| License Flip | `license-flip-dashboard` (private) | <https://dashboard.kalpaantar.com/license-flip-dashboard/> | Live |
+| License Flip | `license-flip-dashboard` (private) | Not published; shared as a download | Internal |
 
 ## How the domain works
 

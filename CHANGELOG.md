@@ -2,6 +2,11 @@
 
 Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.0.1] - 2026-12-07
+
+### Changed
+- License Flip card shows as Internal with no link; that dashboard is private and not published.
+
 ## [1.0.0] - 2026-12-07
 
 ### Changed
